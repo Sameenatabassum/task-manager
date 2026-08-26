@@ -1,0 +1,74 @@
+.editor-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fafafa;
+}
+
+/* Header */
+.editor-header {
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Button */
+.process-btn {
+  padding: 8px 16px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.process-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Processing text */
+.processing-text {
+  font-size: 13px;
+  color: gray;
+}
+
+/* Content */
+.editor-content {
+  padding: 25px;
+}
+
+/* Tag */
+.tag {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.editor-content h2 {
+  margin-bottom: 15px;
+}
+
+/* Body */
+.editor-content p {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Empty */
+.empty-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: gray;
+}
